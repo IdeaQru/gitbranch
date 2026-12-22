@@ -43,6 +43,7 @@ class ManajemenDosen:
 sistem_dosen = ManajemenDosen()
 sistem_dosen.tambah_dosen("0715088501", "Dr. Andi Wijaya, M.T.", "Sistem Kendali", "Lektor")
 sistem_dosen.tambah_dosen("0722049002", "Siti Aminah, S.Kom., M.Cs.", "Basis Data")
+sistem_dosen.tambah_dosen("0781718718", "Dr. Abdullah Fiqru Siech S.Tr.T , M.Sc ", "Programming")
 
 for dsn in sistem_dosen.tampilkan_semua():
     print(f"{dsn.nidn} - {dsn.nama} | {dsn.keahlian} ({dsn.jabatan_fungsional})")
